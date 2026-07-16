@@ -1,0 +1,6 @@
+# Ignore local tooling noise; keep the skill portable.
+.DS_Store
+*.pyc
+__pycache__/
+.idea/
+.vscode/
